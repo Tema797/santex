@@ -54,17 +54,11 @@ export function showToast(message) {
 }
 
 /**
- * Клік по телефону.
- * Телефон/планшет: працює звичайне посилання tel: — відкривається набір номера.
- * Комп'ютер: tel: зазвичай нікуди не веде, тож копіюємо номер і показуємо підказку.
+ * Клік по телефону: завжди працює звичайне посилання tel: — на iPhone/Android
+ * відкривається набір номера, на комп'ютері — програма для дзвінків
+ * (Phone Link у Windows, FaceTime на Mac, Skype тощо, якщо вона налаштована).
  */
-export function onPhoneClick(e) {
-  if (isMobileDevice()) return
-  e.preventDefault()
-  copyText(site.phone).then((ok) =>
-    showToast(ok ? `Номер ${site.phone} скопійовано` : `Наш номер: ${site.phone}`)
-  )
-}
+export function onPhoneClick() {}
 
 /**
  * Клік по Viber.

@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { track } from '../lib/analytics'
+import './ConsultForm.css'
 
 /**
  * Універсальна форма заявки.
