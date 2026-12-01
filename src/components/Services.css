@@ -106,27 +106,62 @@
   opacity: 0.9;
 }
 
-/* ---- Responsive ---- */
-@media (max-width: 900px) {
-  .services__grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .service-promo {
-    grid-column: span 2;
-  }
+.services__hint {
+  display: none;
 }
 
-@media (max-width: 560px) {
+/* ---- Responsive: планшет і телефон — гортання вбік ---- */
+@media (max-width: 900px) {
+  .services__hint {
+    display: block;
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--blue-700);
+    text-align: center;
+  }
   .services__grid {
-    grid-template-columns: 1fr;
+    margin-top: 16px;
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    /* картки доходять до краю екрана, видно шматок наступної */
+    margin-inline: calc(-1 * var(--gutter));
+    padding: 4px var(--gutter) 12px;
+    scroll-padding-inline: var(--gutter);
+  }
+  .services__grid::-webkit-scrollbar {
+    display: none;
+  }
+  .service-card,
+  .service-promo {
+    flex: 0 0 44%;
+    scroll-snap-align: start;
+  }
+  .service-card:hover {
+    transform: none;
   }
   .service-promo {
-    grid-column: span 1;
+    grid-column: auto;
     flex-direction: column;
     text-align: center;
-    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .service-promo__title {
+    font-size: 20px;
   }
   .service-promo__img {
     width: 140px;
+  }
+}
+
+@media (max-width: 600px) {
+  .service-card,
+  .service-promo {
+    flex-basis: 82%;
   }
 }

@@ -12,6 +12,8 @@ export default function Services({ onConsult }) {
           Надаємо вирішення будь-яких сантехнічних задач — швидко, професійно, з гарантією якості
         </p>
 
+        <p className="services__hint" aria-hidden="true">Гортайте вбік →</p>
+
         <div className="services__grid">
           {services.map((s) => (
             <article className="service-card" key={s.id}>
