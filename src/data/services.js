@@ -30,6 +30,11 @@ export const services = [
     image: '/images/service-siphon.jpg',
   },
   {
+    id: 'septic',
+    title: 'Септики: монтаж, ремонт, чистка та підключення каналізації',
+    image: '/images/extra-sewer2.jpg',
+  },
+  {
     id: 'washer',
     title: 'Встановлення, підключення пральної або посудомийної машини',
     image: '/images/work-washer-2.jpg',

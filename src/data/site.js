@@ -20,6 +20,24 @@ export const site = {
   telegram: telegramUsername ? `https://t.me/${telegramUsername}` : `https://t.me/+${phoneDigits}`,
 }
 
+// Де працює майстер (для блоку «Де працюємо» і даних для Google)
+export const areas = [
+  'Київ',
+  'Ірпінь',
+  'Буча',
+  'Гостомель',
+  'Вишгород',
+  'Бровари',
+  'Бориспіль',
+  'Вишневе',
+  'Боярка',
+  'Софіївська Борщагівка',
+  'Петропавлівська Борщагівка',
+  'Коцюбинське',
+]
+
+export const hours = 'щодня з 8:00 до 20:00'
+
 export const nav = [
   { label: 'Головна', href: '#home' },
   { label: 'Послуги', href: '#services' },

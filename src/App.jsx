@@ -5,6 +5,8 @@ import Services from './components/Services'
 import Pricing from './components/Pricing'
 import About from './components/About'
 import Works from './components/Works'
+import Zone from './components/Zone'
+import Faq from './components/Faq'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import FloatingContact from './components/FloatingContact'
@@ -75,6 +77,8 @@ export default function App() {
         <Pricing />
         <About onConsult={openConsult} />
         <Works onOpenWork={openWork} />
+        <Zone />
+        <Faq />
         <Contact />
       </main>
 

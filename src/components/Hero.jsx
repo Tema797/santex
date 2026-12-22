@@ -11,10 +11,10 @@ export default function Hero({ onConsult, onCallout }) {
       <div className="container hero__inner">
         <div className="hero__panel">
           <h1 className="hero__title">
-            Професійні<br />сантехнічні послуги
+            Сантехнік у Києві<br />та Київській області
           </h1>
           <p className="hero__subtitle">
-            Рішення будь-яких проблем від діагностики до монтажу — замовляйте майстра зараз!
+            Професійні сантехнічні послуги з виїздом майстра щодня з 8:00 до 20:00 — від діагностики до монтажу.
           </p>
           <div className="hero__actions">
             <button className="btn btn--primary" onClick={() => onConsult()}>
